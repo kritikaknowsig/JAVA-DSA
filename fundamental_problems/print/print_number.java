@@ -1,0 +1,18 @@
+package fundamental_problems.print;
+
+public class print_number {
+
+    public static void printnum(int n){
+        for (int i = 1; i<=n; i++){
+            for (int j = 1; j<=i; j++){
+                System.out.print(j);
+            }
+            System.out.println();
+        }
+    }
+
+    public static void main(String[] args) {
+        printnum(5);
+    }
+    
+}
